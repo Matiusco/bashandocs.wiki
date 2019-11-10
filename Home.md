@@ -5,4 +5,5 @@ Bem-vindo ao wiki do **BashANDocs**!
 * Curso Bash
 * Exemplos
 * Wiki  
+* Quizz
 
